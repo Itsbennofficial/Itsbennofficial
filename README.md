@@ -22,4 +22,6 @@ I build websites and web apps for businesses in Kenya, from the first design to 
 
 ## Find me
 
+Have a project in mind? Email me at **[davidkabeni85@gmail.com](mailto:davidkabeni85@gmail.com)**.
+
 [Instagram](https://instagram.com/kabenitech) · [TikTok](https://tiktok.com/@kabeni.tech) · [YouTube](https://youtube.com/@KabeniTech)
